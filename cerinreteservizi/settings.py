@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-xd6-o!ee*(m8nua=u+0veksxsm#^+9n3t(yf(-)erb&!aihj)d
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['cerinreteservizi.it', 'www.cerinreteservizi.it', '.cleverapps.io', 'localhost', '127.0.0.1']
 
 
 # Application definition
